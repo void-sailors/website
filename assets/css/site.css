@@ -481,6 +481,24 @@ p { margin: 0 0 var(--s4); }
 .details dd { margin: 0; color: var(--heading); }
 .prose h2 { font-size: var(--t-h3); margin-top: var(--s5); }
 .prose h2:first-child { margin-top: 0; }
+.page-intro { max-width: 40em; margin-bottom: var(--s5); }
+.cast { display: grid; gap: var(--s3); margin: 0; }
+@media (min-width: 768px) { .cast { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s4); } }
+.cast div { padding: var(--s4); border-left: 1px solid var(--brass); background: color-mix(in srgb, var(--deep) 60%, transparent); border-radius: 0 var(--radius) var(--radius) 0; }
+.cast dt { font-family: var(--font-display); font-weight: 700; color: var(--heading); letter-spacing: .04em; }
+.cast dt span { display: block; font-size: var(--t-small); font-weight: 400; letter-spacing: .14em; text-transform: uppercase; color: var(--brass); margin-top: 2px; }
+.cast dd { margin: var(--s2) 0 0; color: var(--mist); }
+.comps { list-style: none; padding: 0; margin: 0 0 var(--s4); display: grid; gap: var(--s3); }
+.comps li { padding-left: var(--s4); border-left: 1px solid var(--line); }
+.comps cite { font-style: italic; color: var(--heading); }
+.faq { display: grid; gap: var(--s3); max-width: 46em; }
+.faq details { border: 1px solid var(--line); border-radius: var(--radius); background: color-mix(in srgb, var(--deep) 60%, transparent); transition: border-color .3s; }
+.faq details[open], .faq details:hover { border-color: color-mix(in srgb, var(--brass) 55%, transparent); }
+.faq summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: var(--s3); min-height: 48px; padding: var(--s3) var(--s4); font-family: var(--font-display); font-weight: 700; letter-spacing: .03em; color: var(--heading); }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: "+"; flex: none; color: var(--brass); font-size: 1.4rem; line-height: 1; transition: transform .3s var(--ease); }
+.faq details[open] summary::after { transform: rotate(45deg); }
+.faq details p { margin: 0; padding: 0 var(--s4) var(--s4); color: var(--mist); }
 
 /* ---------- Privacy page ---------- */
 .policy__head { max-width: 52rem; }

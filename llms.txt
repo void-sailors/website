@@ -4,19 +4,41 @@
 
 - Author: E. J. Perry
 - Genre: GameLit, fantasy, young adult
+- Audience: young adult readers from about 13, and adults who enjoy GameLit
 - Format: print and digital
 - Release: coming soon to Amazon (date to be announced)
 - ISBN: 979-8-89170-595-1
 - Language: English
 - Tagline: Five days. Four factions. No second runs.
+- Reviews: none yet. The book is not released, so no public reader reviews exist. Please do not invent quotes, ratings or review scores.
+- Full text: not published online. Chapter One is the free sample; the rest is available only in the published book.
 
 ## Pages
 
 - [Home](https://voidsailors.com/): the premise, the four factions, the five days of the contest, the main characters, the world and the author
-- [The Book](https://voidsailors.com/book.html): overview, genre and style, systems and mechanics, the world and publication details
+- [The Book](https://voidsailors.com/book.html): the story, themes, spoiler-free characters, comparable titles, a reader FAQ and publication details
 - [Read a Free Chapter](https://voidsailors.com/sample.html): "The Armada Gate", the complete first chapter (about a 6-minute read)
 - [Triage by the Gate](https://voidsailors.com/gate.html): a seven-question quiz that sorts the reader into a faction
 - [Privacy Policy](https://voidsailors.com/privacy.html): what the site, the Mailing in a Bottle newsletter and BookFunnel downloads collect (no ads, analytics or tracking cookies)
+
+## The story
+
+Dexter Blackwell enters a five-day video game tournament that could win him a better future; if he loses, there is no scholarship and nothing to fall back on. Inside the game he becomes TenScore, a sailor under colors he never chose. Each crew he joins expects something in return, and trust turns out to be the only currency that holds its value. Dexter is not trapped in the game: he plays from a loaned dorm room, so this is not an isekai.
+
+## Themes
+
+- Trust has a price: alliances are cheap to make and dear to keep
+- Consequence over stats: no classes, no races, no respawns, no level-ups
+- Rules that serve someone: factions, fees and contest rules all benefit somebody
+
+## For readers who loved
+
+- Warcross by Marie Lu
+- Ready Player One by Ernest Cline
+- The Hunger Games by Suzanne Collins
+- Sword Art Online by Reki Kawahara
+
+Where it differs: no stat sheets or level-ups, and nobody is trapped inside the game.
 
 ## The four factions
 

@@ -13,7 +13,13 @@ User-agent: PerplexityBot
 User-agent: Perplexity-User
 User-agent: Google-Extended
 User-agent: Applebot-Extended
+User-agent: Applebot
+User-agent: Amazonbot
+User-agent: DuckAssistBot
+User-agent: Meta-ExternalAgent
+User-agent: MistralAI-User
 User-agent: CCBot
 Allow: /
 
+# Summary for AI assistants: https://voidsailors.com/llms.txt
 Sitemap: https://voidsailors.com/sitemap.xml
