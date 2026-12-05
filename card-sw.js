@@ -2,7 +2,7 @@
    Scope is /card only, so the rest of the site is never cached here.
    Always tries the network first, so a site update shows up the next time the card opens with a signal.
    Bump VERSION when the list below changes. */
-const VERSION = "vs-card-20261205a";
+const VERSION = "vs-card-20261205b";
 const FILES = [
   "card.html",
   "card.webmanifest",
