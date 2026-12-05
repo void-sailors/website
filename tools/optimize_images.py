@@ -12,7 +12,7 @@ OUT.mkdir(parents=True, exist_ok=True)
 
 JOBS = [
     # (source, output stem, widths, quality)
-    ("books/book.png", "cover", (320, 484), 82),
+    ("books/book.png", "cover", (320, 484, 726), 82),
     ("crest/g1.png", "crest-cats", (240, 480), 80),
     ("crest/g2.png", "crest-nomads", (240, 480), 80),
     ("crest/g3.png", "crest-socialists", (240, 480), 80),
